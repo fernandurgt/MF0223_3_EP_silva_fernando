@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  srv_dev_xx:
+    image: ubuntu:22.04
+    container_name: srv_dev_xx
+    stdin_open: true
+    tty: true  ## emulando el terminal
+    volumes:
+      - datos_devxx:/var/empresa
+    networks:
+      - net_devxx
+    ports:
+      - "8090:3000"
+
+volumes:
+  datos_devxx:
+
+networks:
+  net_devxx:
